@@ -52,9 +52,6 @@ During my attachment at **NYS Nairobi**, I gained practical exposure to ICT supp
 
 - **GitHub:** [@chrispusm](https://github.com/chrispusm)
 - **Email:** [chrispusm111@gmail.com](mailto:chrispusm111@gmail.com)
-- **Portfolio:** Add your deployed portfolio URL here when it is published
-- **LinkedIn:** Add your LinkedIn profile URL when available
 
----
 
 *Thanks for visiting. Feel free to explore my repositories and follow my learning journey.*
